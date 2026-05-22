@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Care Compass Hospitals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Book an Appointment</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="doctor.html">Doctors</a></li>
+                <li><a href="appointment.html">Book Appointment</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+    
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Appointment Form</h2>
+            <form action="submit_appointment.php" method="post">
+                <label for="patient_name">Full Name:</label>
+                <input type="text" id="patient_name" name="patient_name" required>
+
+                <label for="patient_email">Email:</label>
+                <input type="email" id="patient_email" name="patient_email" required>
+
+                <label for="doctor_name">Select Doctor:</label>
+                <select id="doctor_name" name="doctor_name" required>
+                    <option value="Dr.Kavinda Rajapaksa">Dr.Kavinda Rajapaksa-Cardiology</option>
+                    <option value="Dr. Shanika Dissanayake">Dr. Shanika Dissanayake- Orthopedist</option>
+                    <option value="Dr. Roshan Fernando">Dr.Roshan Fernando-  Dermatology</option>
+                
+                </select>
+
+                <label for="appointment_date">Appointment Date:</label>
+                <input type="date" id="appointment_date" name="appointment_date" required>
+
+                <label for="appointment_time">Appointment Time:</label>
+                <input type="time" id="appointment_time" name="appointment_time" required>
+
+            
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2010 Care Compass Hospitals</p>
+    </footer>
+</body>
+</html>
